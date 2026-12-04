@@ -1,0 +1,24 @@
+{
+  "summary": "Your latest HbA1c (8.2%) and Fasting Glucose (148 mg/dL) remain above the typical target range, though LDL improved slightly compared to your previous test. Kidney function (Creatinine 1.0 mg/dL) is within the normal reference range.",
+  "trends": [
+    {
+      "canonical_name": "HbA1c",
+      "direction": "worsening",
+      "latest_value": 8.2,
+      "unit": "%",
+      "plain_explanation": "HbA1c reflects your average blood sugar over the past 2 to 3 months. At 8.2%, it is above the normal 4.0–5.6% range and slightly higher than your prior 7.8% reading."
+    },
+    {
+      "canonical_name": "LDL",
+      "direction": "improving",
+      "latest_value": 164.0,
+      "unit": "mg/dL",
+      "plain_explanation": "LDL is often called 'bad' cholesterol. While 164 mg/dL is still above the optimal <100 mg/dL target, it has come down from 178 mg/dL."
+    }
+  ],
+  "doctor_questions": [
+    "My HbA1c rose from 7.8% to 8.2% — should my diabetes medication dose or meal timing be adjusted?",
+    "My LDL is trending down but still at 164 mg/dL — what target level should we aim for next?"
+  ],
+  "disclaimer": "This summary is for educational clarity only and is not a medical diagnosis. Always review lab results with your doctor."
+}
