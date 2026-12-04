@@ -1,0 +1,32 @@
+{
+  "checked_count": 3,
+  "has_major_interaction": true,
+  "drug_drug_interactions": [
+    {
+      "drug_a": "Warfarin",
+      "drug_b": "Ibuprofen",
+      "severity": "major",
+      "summary": "Concurrent use of NSAIDs (Ibuprofen) with Warfarin significantly increases the risk of serious gastrointestinal bleeding.",
+      "recommendation": "Do not combine without explicit physician supervision; consult your prescribing doctor about safer alternatives.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:warfarin"
+    }
+  ],
+  "drug_food_warnings": [
+    {
+      "drug": "Metformin",
+      "food_or_substance": "Alcohol",
+      "severity": "moderate",
+      "summary": "Excessive alcohol intake with Metformin increases the risk of lactic acidosis.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "Ibuprofen",
+      "food_or_substance": "Empty Stomach",
+      "severity": "minor",
+      "summary": "Take with food or milk to reduce stomach irritation.",
+      "source": "OpenFDA Drug Label"
+    }
+  ],
+  "disclaimer": "Informational safety check only. Consult a licensed physician or pharmacist before starting, stopping, or changing any medication."
+}

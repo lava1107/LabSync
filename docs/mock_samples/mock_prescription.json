@@ -1,0 +1,44 @@
+{
+  "document_type": "prescription",
+  "document_date": "2026-11-28",
+  "medications": [
+    {
+      "raw_name": "Tab. Dolo 650",
+      "generic_name": "Acetaminophen",
+      "rxcui": "161",
+      "dose": "650 mg",
+      "frequency": "1-0-1",
+      "timing_tags": ["morning", "night", "after_food"],
+      "duration_days": 5,
+      "confidence": 0.94,
+      "needs_review": false,
+      "review_reason": null
+    },
+    {
+      "raw_name": "Tab. Glycomet",
+      "generic_name": "Metformin",
+      "rxcui": "6809",
+      "dose": "500 mg",
+      "frequency": "1-0-1",
+      "timing_tags": ["morning", "night", "after_food"],
+      "duration_days": 30,
+      "confidence": 0.62,
+      "needs_review": true,
+      "review_reason": "Handwritten dosage '500 mg' vs '850 mg' is smudged; please confirm against the image."
+    },
+    {
+      "raw_name": "Tab. Brufen 400",
+      "generic_name": "Ibuprofen",
+      "rxcui": "5640",
+      "dose": "400 mg",
+      "frequency": "0-1-0",
+      "timing_tags": ["afternoon", "after_food"],
+      "duration_days": 5,
+      "confidence": 0.91,
+      "needs_review": false,
+      "review_reason": null
+    }
+  ],
+  "biomarkers": [],
+  "overall_needs_review": true
+}
