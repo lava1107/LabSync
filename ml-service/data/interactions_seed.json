@@ -1,0 +1,174 @@
+{
+  "drug_drug": [
+    {
+      "pair": ["warfarin", "ibuprofen"],
+      "severity": "major",
+      "summary": "Concurrent use of NSAIDs (Ibuprofen) with Warfarin significantly increases the risk of serious gastrointestinal bleeding.",
+      "recommendation": "Do not combine without explicit physician supervision; consult your prescribing doctor about safer alternatives.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:warfarin"
+    },
+    {
+      "pair": ["warfarin", "aspirin"],
+      "severity": "major",
+      "summary": "Combining Aspirin and Warfarin markedly increases the risk of severe hemorrhage and gastrointestinal bleeding.",
+      "recommendation": "Only use together if specifically prescribed by a cardiologist or hematologist with close INR monitoring.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:warfarin"
+    },
+    {
+      "pair": ["aspirin", "ibuprofen"],
+      "severity": "moderate",
+      "summary": "Ibuprofen can interfere with the antiplatelet cardioprotective effect of low-dose Aspirin and increase stomach bleeding risk.",
+      "recommendation": "Ask your doctor about timing separation or alternative pain relief.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:aspirin"
+    },
+    {
+      "pair": ["clopidogrel", "omeprazole"],
+      "severity": "major",
+      "summary": "Omeprazole inhibits CYP2C19 activation of Clopidogrel, reducing its antiplatelet effectiveness.",
+      "recommendation": "Discuss switching Omeprazole to Pantoprazole with your physician.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:clopidogrel"
+    },
+    {
+      "pair": ["clopidogrel", "aspirin"],
+      "severity": "moderate",
+      "summary": "Dual antiplatelet therapy increases bleeding risk, though it is sometimes intentionally prescribed after cardiac procedures.",
+      "recommendation": "Confirm with your doctor that both blood thinners are intentionally co-prescribed and watch for unusual bruising or bleeding.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:clopidogrel"
+    },
+    {
+      "pair": ["telmisartan", "ibuprofen"],
+      "severity": "moderate",
+      "summary": "NSAIDs such as Ibuprofen may reduce the blood-pressure-lowering effect of Telmisartan and strain kidney function.",
+      "recommendation": "Avoid prolonged NSAID use and monitor blood pressure and kidney function.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:telmisartan"
+    },
+    {
+      "pair": ["telmisartan", "spironolactone"],
+      "severity": "major",
+      "summary": "Combining an ARB (Telmisartan) with Spironolactone increases the risk of dangerous hyperkalemia (high blood potassium).",
+      "recommendation": "Requires regular serum potassium and creatinine monitoring under medical supervision.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:spironolactone"
+    },
+    {
+      "pair": ["lisinopril", "spironolactone"],
+      "severity": "major",
+      "summary": "Combining Lisinopril with Spironolactone increases the risk of severe hyperkalemia.",
+      "recommendation": "Consult your physician; regular potassium monitoring is necessary.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:lisinopril"
+    },
+    {
+      "pair": ["lisinopril", "ibuprofen"],
+      "severity": "moderate",
+      "summary": "NSAIDs can blunt Lisinopril's blood pressure control and increase the risk of acute kidney injury.",
+      "recommendation": "Consult your doctor before using NSAIDs regularly.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:lisinopril"
+    },
+    {
+      "pair": ["metformin", "furosemide"],
+      "severity": "moderate",
+      "summary": "Furosemide can increase Metformin blood levels and alter blood glucose control.",
+      "recommendation": "Monitor blood sugar closely and confirm dosage with your doctor.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:metformin"
+    },
+    {
+      "pair": ["metformin", "glimepiride"],
+      "severity": "minor",
+      "summary": "Commonly prescribed together for diabetes, but combined therapy increases the risk of hypoglycemia (low blood sugar).",
+      "recommendation": "Take consistently with meals and watch for dizziness, sweating, or shakiness.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:glimepiride"
+    },
+    {
+      "pair": ["levothyroxine", "calcium carbonate"],
+      "severity": "moderate",
+      "summary": "Calcium binds Levothyroxine in the gut and significantly decreases thyroid hormone absorption.",
+      "recommendation": "Separate Levothyroxine and Calcium supplements by at least 4 hours.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:levothyroxine"
+    },
+    {
+      "pair": ["ciprofloxacin", "calcium carbonate"],
+      "severity": "moderate",
+      "summary": "Calcium reduces Ciprofloxacin absorption, which can make the antibiotic less effective.",
+      "recommendation": "Take Ciprofloxacin at least 2 hours before or 6 hours after calcium supplements.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:ciprofloxacin"
+    },
+    {
+      "pair": ["warfarin", "acetaminophen"],
+      "severity": "moderate",
+      "summary": "High or prolonged doses of Acetaminophen may elevate INR and increase bleeding risk with Warfarin.",
+      "recommendation": "Limit Acetaminophen dose and notify your anticoagulation clinic if used for more than a few days.",
+      "source": "OpenFDA + DDInter",
+      "citation_url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:warfarin"
+    }
+  ],
+  "drug_food": [
+    {
+      "drug": "metformin",
+      "food_or_substance": "Alcohol",
+      "severity": "moderate",
+      "summary": "Excessive alcohol intake with Metformin increases the risk of lactic acidosis.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "ibuprofen",
+      "food_or_substance": "Empty Stomach",
+      "severity": "minor",
+      "summary": "Take with food or milk to reduce stomach irritation.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "aspirin",
+      "food_or_substance": "Alcohol / Empty Stomach",
+      "severity": "moderate",
+      "summary": "Alcohol and taking Aspirin without food increase the risk of stomach irritation and bleeding.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "warfarin",
+      "food_or_substance": "Alcohol / High Vitamin-K Leafy Greens",
+      "severity": "moderate",
+      "summary": "Sudden changes in Vitamin-K rich foods (spinach, kale) or alcohol can alter Warfarin's blood-thinning effect.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "atorvastatin",
+      "food_or_substance": "Grapefruit Juice",
+      "severity": "moderate",
+      "summary": "Large amounts of grapefruit juice can raise Atorvastatin levels in the blood and increase muscle side-effect risk.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "levothyroxine",
+      "food_or_substance": "Food / Coffee / Milk",
+      "severity": "moderate",
+      "summary": "Take on an empty stomach 30 to 60 minutes before breakfast or coffee for consistent absorption.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "ciprofloxacin",
+      "food_or_substance": "Dairy Products / Calcium-Fortified Juice",
+      "severity": "moderate",
+      "summary": "Taking Ciprofloxacin alone with milk, yogurt, or calcium-fortified drinks can reduce antibiotic absorption.",
+      "source": "OpenFDA Drug Label"
+    },
+    {
+      "drug": "acetaminophen",
+      "food_or_substance": "Alcohol",
+      "severity": "moderate",
+      "summary": "Regular or heavy alcohol consumption with Acetaminophen increases the risk of liver toxicity.",
+      "source": "OpenFDA Drug Label"
+    }
+  ]
+}
